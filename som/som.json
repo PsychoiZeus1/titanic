@@ -1,0 +1,1609 @@
+{
+ "duracao_s": 48.0,
+ "fps_autoria": 24.0,
+ "alvo_lufs": -16.0,
+ "voz": {
+  "arquivo": "narracion\\titanic_jorge.mp3",
+  "loudnorm": {
+   "I": -16.3,
+   "TP": -4.5
+  },
+  "ganho_fino_db": 0.3,
+  "I": -16.0,
+  "TP": -4.2,
+  "env30_mediana_fala": -18.59,
+  "env30_p95": -13.73,
+  "env30_max": -10.92
+ },
+ "trilha": {
+  "arquivo": "som\\fuentes_mixkit\\musica\\614_silent_descent.mp3",
+  "titulo": "Silent Descent (614)",
+  "autor": "Eugenio Mininni",
+  "inicio_s": 0.0,
+  "fade_in_s": 0.8,
+  "fade_out_s": 2.4,
+  "lufs": -25.0,
+  "tp": -10.6,
+  "licenca": "Mixkit Stock Music Free License — «Silent Descent» (614) (https://mixkit.co/free-stock-music/)",
+  "duck_db": 5.0,
+  "duck_reducao_media_db": 3.57
+ },
+ "camas": [
+  {
+   "arquivo": "1191_mar_distante_hum.mp3",
+   "de_s": 0.0,
+   "ate_s": 17.2,
+   "nota": "mar distante (gancho, título, navio e 10 de abril)",
+   "alvo_mediano_sobre_voz_db": -26.0,
+   "ganho_db": -21.98,
+   "mediana_env30_dbfs": -44.59
+  },
+  {
+   "arquivo": "1194_mar_grosso_loop.mp3",
+   "de_s": 16.6,
+   "ate_s": 39.2,
+   "nota": "mar grosso (viagem, noite e naufrágio)",
+   "alvo_mediano_sobre_voz_db": -21.5,
+   "ganho_db": -19.51,
+   "mediana_env30_dbfs": -40.09
+  },
+  {
+   "arquivo": "1172_vento_frio.mp3",
+   "de_s": 23.2,
+   "ate_s": 33.0,
+   "nota": "vento frio da noite de 14 de abril",
+   "alvo_mediano_sobre_voz_db": -25.0,
+   "ganho_db": -18.45,
+   "mediana_env30_dbfs": -43.59
+  },
+  {
+   "arquivo": "1046_relogio_campainha.mp3",
+   "de_s": 25.1,
+   "ate_s": 27.9,
+   "nota": "relógio de campainha no 23:40",
+   "alvo_mediano_sobre_voz_db": -24.0,
+   "ganho_db": -7.7,
+   "mediana_env30_dbfs": -42.59
+  },
+  {
+   "arquivo": "1045_relogio_tic_tac.mp3",
+   "de_s": 32.9,
+   "ate_s": 38.3,
+   "nota": "tic-tac do intervalo 23:40 → 02:20",
+   "alvo_mediano_sobre_voz_db": -23.5,
+   "ganho_db": -3.24,
+   "mediana_env30_dbfs": -42.09
+  },
+  {
+   "arquivo": "1196_mar_ondas_loop.mp3",
+   "de_s": 38.2,
+   "ate_s": 48.0,
+   "nota": "mar calmo (plano aberto e fecho)",
+   "alvo_mediano_sobre_voz_db": -22.5,
+   "ganho_db": -16.26,
+   "mediana_env30_dbfs": -41.09
+  }
+ ],
+ "stems_no_nivel_final": {
+  "voz": {
+   "I": -15.9,
+   "rms_db": -19.88,
+   "pico_db": -4.11
+  },
+  "musica": {
+   "I": -28.0,
+   "rms_db": -30.99,
+   "pico_db": -12.07
+  },
+  "camas": {
+   "I": -35.0,
+   "rms_db": -38.11,
+   "pico_db": -14.97
+  },
+  "efeitos": {
+   "I": -26.2,
+   "rms_db": -30.66,
+   "pico_db": -3.6
+  },
+  "musica_sem_duck": {
+   "I": -24.9,
+   "rms_db": -27.9,
+   "pico_db": -10.51
+  }
+ },
+ "mix_antes_master": {
+  "I": -16.1,
+  "TP": -1.5
+ },
+ "ganho_master_db": 0.1,
+ "master": {
+  "I": -16.0,
+  "TP": -1.8
+ },
+ "eventos": [
+  {
+   "t": 0.083,
+   "q": 2,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "título «Viajes con reloj»",
+   "alvo_sobre_voz_db": -9.5,
+   "ganho_db": -10.29,
+   "pico_env30_dbfs": -28.09,
+   "pico_amostra_dbfs": -10.82
+  },
+  {
+   "t": 0.143,
+   "q": 3,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TITULO_1:VIAJES",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 0.167,
+   "q": 4,
+   "arquivo": "2368_caneta_assina.mp3",
+   "nota": "traço do gancho (Southampton → pecio)",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": -13.64,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -20.63
+  },
+  {
+   "t": 0.857,
+   "q": 21,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TITULO_1:RELOJ",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.32,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.28
+  },
+  {
+   "t": 1.667,
+   "q": 40,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "título «El tiempo es la tensión»",
+   "alvo_sobre_voz_db": -12.5,
+   "ganho_db": -7.14,
+   "pico_env30_dbfs": -31.09,
+   "pico_amostra_dbfs": -8.62
+  },
+  {
+   "t": 1.786,
+   "q": 43,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TITULO_2:TIEMPO",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.1,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.07
+  },
+  {
+   "t": 2.5,
+   "q": 60,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TITULO_2:TENSIÓN",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 3.25,
+   "q": 78,
+   "arquivo": "2945_galho_quebra.mp3",
+   "nota": "o traço para em seco (gancho)",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -9.29,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -10.72
+  },
+  {
+   "t": 3.28,
+   "q": 79,
+   "arquivo": "498_heartbeat_impact.mp3",
+   "nota": "baque surdo do congelamento",
+   "alvo_sobre_voz_db": -12.5,
+   "ganho_db": -24.35,
+   "pico_env30_dbfs": -31.09,
+   "pico_amostra_dbfs": -25.08
+  },
+  {
+   "t": 3.333,
+   "q": 80,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "rota fantasma tracejada (pecio → Nova York)",
+   "alvo_sobre_voz_db": -14.5,
+   "ganho_db": -13.6,
+   "pico_env30_dbfs": -33.09,
+   "pico_amostra_dbfs": -20.57
+  },
+  {
+   "t": 3.792,
+   "q": 91,
+   "arquivo": "3108_cristal_chime.mp3",
+   "nota": "flash q88",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -14.85,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -17.68
+  },
+  {
+   "t": 3.833,
+   "q": 92,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "tira TITANIC",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -10.94,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -11.65
+  },
+  {
+   "t": 4.071,
+   "q": 98,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TITANIC:TITANIC",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.22,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.22
+  },
+  {
+   "t": 4.333,
+   "q": 104,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "tira SUBTITULO",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -4.57,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -7.68
+  },
+  {
+   "t": 5.214,
+   "q": 125,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador SUBTITULO:RUTA",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 5.857,
+   "q": 141,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador SUBTITULO:CORTA",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.32,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.28
+  },
+  {
+   "t": 7.158,
+   "q": 172,
+   "arquivo": "2378_tesoura_corta.mp3",
+   "nota": "tesoura q170",
+   "alvo_sobre_voz_db": -10.0,
+   "ganho_db": -9.91,
+   "pico_env30_dbfs": -28.59,
+   "pico_amostra_dbfs": -11.3
+  },
+  {
+   "t": 7.208,
+   "q": 173,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "rasgo q170",
+   "alvo_sobre_voz_db": -8.0,
+   "ganho_db": -10.29,
+   "pico_env30_dbfs": -26.59,
+   "pico_amostra_dbfs": -10.66
+  },
+  {
+   "t": 7.208,
+   "q": 173,
+   "arquivo": "2385_papel_arruga.mp3",
+   "nota": "papel rasgado q170",
+   "alvo_sobre_voz_db": -9.5,
+   "ganho_db": -4.26,
+   "pico_env30_dbfs": -28.09,
+   "pico_amostra_dbfs": -4.2
+  },
+  {
+   "t": 7.417,
+   "q": 178,
+   "arquivo": "1530_papel_desliza.mp3",
+   "nota": "tira TIRA_BARCO",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -10.11,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -10.78
+  },
+  {
+   "t": 7.5,
+   "q": 180,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_BARCO:BARCO",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.09,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.07
+  },
+  {
+   "t": 7.75,
+   "q": 186,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão REBOQUE",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 7.75,
+   "q": 186,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador REBOQUE",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -7.07,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.11
+  },
+  {
+   "t": 7.857,
+   "q": 189,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_BARCO:MÁS",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 8.0,
+   "q": 192,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão BOTES",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 8.0,
+   "q": 192,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador BOTES",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -7.92,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.91
+  },
+  {
+   "t": 8.143,
+   "q": 195,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_BARCO:GRANDE",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.22,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.21
+  },
+  {
+   "t": 8.714,
+   "q": 209,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_BARCO:MUNDO",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.43
+  },
+  {
+   "t": 9.333,
+   "q": 224,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_BOTES:LLEVABA",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.32,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.28
+  },
+  {
+   "t": 9.333,
+   "q": 224,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "tira TIRA_BOTES",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -10.78,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -11.47
+  },
+  {
+   "t": 9.5,
+   "q": 228,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_BOTES:BOTES",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.1,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.09
+  },
+  {
+   "t": 9.5,
+   "q": 228,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "ficha BOTES",
+   "alvo_sobre_voz_db": -12.5,
+   "ganho_db": -7.14,
+   "pico_env30_dbfs": -31.09,
+   "pico_amostra_dbfs": -8.62
+  },
+  {
+   "t": 9.5,
+   "q": 228,
+   "arquivo": "1061_relogio_tick.mp3",
+   "nota": "tique da ficha BOTES",
+   "alvo_sobre_voz_db": -13.0,
+   "ganho_db": 5.21,
+   "pico_env30_dbfs": -31.59,
+   "pico_amostra_dbfs": -10.04
+  },
+  {
+   "t": 10.357,
+   "q": 249,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_BOTES:MITAD",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 10.357,
+   "q": 249,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador CHIP_BOTES:PLAZAS EN BOTES",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.22,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.22
+  },
+  {
+   "t": 11.083,
+   "q": 266,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_2200:2.200",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 11.083,
+   "q": 266,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_2200:PERSONAS",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.32,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.28
+  },
+  {
+   "t": 11.083,
+   "q": 266,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "tira TIRA_2200",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -5.14,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -6.62
+  },
+  {
+   "t": 11.333,
+   "q": 272,
+   "arquivo": "2995_grampeador.mp3",
+   "nota": "carimbo SELO_2200",
+   "alvo_sobre_voz_db": -3.5,
+   "ganho_db": -4.11,
+   "pico_env30_dbfs": -22.09,
+   "pico_amostra_dbfs": -5.55
+  },
+  {
+   "t": 11.333,
+   "q": 272,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "papel do carimbo SELO_2200",
+   "alvo_sobre_voz_db": -8.0,
+   "ganho_db": -8.44,
+   "pico_env30_dbfs": -26.59,
+   "pico_amostra_dbfs": -9.07
+  },
+  {
+   "t": 11.333,
+   "q": 272,
+   "arquivo": "563_tambor_impacto.mp3",
+   "nota": "peso do carimbo SELO_2200",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": -20.11,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -20.19
+  },
+  {
+   "t": 14.458,
+   "q": 347,
+   "arquivo": "2350_sparkle_whoosh.mp3",
+   "nota": "flash q344",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -13.53,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -19.6
+  },
+  {
+   "t": 14.625,
+   "q": 351,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_FECHA:10 DE ABRIL",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.09,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.06
+  },
+  {
+   "t": 14.625,
+   "q": 351,
+   "arquivo": "1530_papel_desliza.mp3",
+   "nota": "tira TIRA_FECHA",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -9.99,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -10.66
+  },
+  {
+   "t": 14.655,
+   "q": 352,
+   "arquivo": "2995_grampeador.mp3",
+   "nota": "carimbo SELO_10ABR",
+   "alvo_sobre_voz_db": -3.5,
+   "ganho_db": -4.11,
+   "pico_env30_dbfs": -22.09,
+   "pico_amostra_dbfs": -5.55
+  },
+  {
+   "t": 14.655,
+   "q": 352,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "papel do carimbo SELO_10ABR",
+   "alvo_sobre_voz_db": -8.0,
+   "ganho_db": -8.44,
+   "pico_env30_dbfs": -26.59,
+   "pico_amostra_dbfs": -9.07
+  },
+  {
+   "t": 14.655,
+   "q": 352,
+   "arquivo": "563_tambor_impacto.mp3",
+   "nota": "peso do carimbo SELO_10ABR",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": -20.42,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -20.52
+  },
+  {
+   "t": 14.917,
+   "q": 358,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão DOCA",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 14.917,
+   "q": 358,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador DOCA",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -6.79,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.4
+  },
+  {
+   "t": 15.357,
+   "q": 369,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_FECHA:1912",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 17.0,
+   "q": 408,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "barco entra no mapa (papel)",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -4.64,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -6.17
+  },
+  {
+   "t": 17.042,
+   "q": 409,
+   "arquivo": "3062_magic_sparkle.mp3",
+   "nota": "flash q406",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -12.85,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -16.82
+  },
+  {
+   "t": 17.1,
+   "q": 410,
+   "arquivo": "3076_casco_rangido.mp3",
+   "nota": "casco do Titanic em Southampton",
+   "alvo_sobre_voz_db": -14.0,
+   "ganho_db": -23.44,
+   "pico_env30_dbfs": -32.59,
+   "pico_amostra_dbfs": -25.8
+  },
+  {
+   "t": 17.333,
+   "q": 416,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão PERFIL",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 17.333,
+   "q": 416,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador PERFIL",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -7.07,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.11
+  },
+  {
+   "t": 17.5,
+   "q": 420,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão SAINDO",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 17.5,
+   "q": 420,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador SAINDO",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -7.92,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.91
+  },
+  {
+   "t": 17.643,
+   "q": 423,
+   "arquivo": "1654_buzina_distante.mp3",
+   "nota": "buzina do Titanic saindo de Southampton",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": -21.62,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -21.71
+  },
+  {
+   "t": 17.643,
+   "q": 423,
+   "arquivo": "2632_whoosh_vento.mp3",
+   "nota": "ar da partida",
+   "alvo_sobre_voz_db": -14.0,
+   "ganho_db": -18.76,
+   "pico_env30_dbfs": -32.59,
+   "pico_amostra_dbfs": -19.8
+  },
+  {
+   "t": 17.643,
+   "q": 423,
+   "arquivo": "2368_caneta_assina.mp3",
+   "nota": "rota da viagem (Southampton → pecio)",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": -13.64,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -20.63
+  },
+  {
+   "t": 19.25,
+   "q": 462,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão CHERB",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 19.25,
+   "q": 462,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador CHERB",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -6.79,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.4
+  },
+  {
+   "t": 19.571,
+   "q": 470,
+   "arquivo": "1061_relogio_tick.mp3",
+   "nota": "tique da escala CHERBURGO",
+   "alvo_sobre_voz_db": -16.0,
+   "ganho_db": 1.33,
+   "pico_env30_dbfs": -34.59,
+   "pico_amostra_dbfs": -13.72
+  },
+  {
+   "t": 19.871,
+   "q": 477,
+   "arquivo": "3076_casco_rangido.mp3",
+   "nota": "casco rangendo em CHERBURGO",
+   "alvo_sobre_voz_db": -15.0,
+   "ganho_db": -24.52,
+   "pico_env30_dbfs": -33.59,
+   "pico_amostra_dbfs": -26.88
+  },
+  {
+   "t": 19.958,
+   "q": 479,
+   "arquivo": "1654_buzina_distante.mp3",
+   "nota": "buzina curta em Cherburgo",
+   "alvo_sobre_voz_db": -15.0,
+   "ganho_db": -22.97,
+   "pico_env30_dbfs": -33.59,
+   "pico_amostra_dbfs": -26.83
+  },
+  {
+   "t": 20.286,
+   "q": 487,
+   "arquivo": "1061_relogio_tick.mp3",
+   "nota": "tique da escala QUEENSTOWN",
+   "alvo_sobre_voz_db": -16.0,
+   "ganho_db": 1.33,
+   "pico_env30_dbfs": -34.59,
+   "pico_amostra_dbfs": -13.72
+  },
+  {
+   "t": 20.583,
+   "q": 494,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão QUEEN",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 20.583,
+   "q": 494,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador QUEEN",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -7.07,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.11
+  },
+  {
+   "t": 20.586,
+   "q": 494,
+   "arquivo": "3076_casco_rangido.mp3",
+   "nota": "casco rangendo em QUEENSTOWN",
+   "alvo_sobre_voz_db": -15.0,
+   "ganho_db": -24.52,
+   "pico_env30_dbfs": -33.59,
+   "pico_amostra_dbfs": -26.88
+  },
+  {
+   "t": 20.75,
+   "q": 498,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão QPART",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 20.75,
+   "q": 498,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador QPART",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -7.92,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.91
+  },
+  {
+   "t": 21.0,
+   "q": 504,
+   "arquivo": "1654_buzina_distante.mp3",
+   "nota": "buzina curta em Queenstown",
+   "alvo_sobre_voz_db": -15.0,
+   "ganho_db": -23.12,
+   "pico_env30_dbfs": -33.59,
+   "pico_amostra_dbfs": -26.97
+  },
+  {
+   "t": 21.583,
+   "q": 518,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "tira TIRA_RUMBO",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -11.1,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -11.88
+  },
+  {
+   "t": 21.786,
+   "q": 523,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_RUMBO:RUMBO",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.22,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.2
+  },
+  {
+   "t": 22.143,
+   "q": 531,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_RUMBO:NUEVA",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 22.429,
+   "q": 538,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_RUMBO:YORK",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.32,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.28
+  },
+  {
+   "t": 23.917,
+   "q": 574,
+   "arquivo": "1492_cinematic_whoosh_fast.mp3",
+   "nota": "empurra q570",
+   "alvo_sobre_voz_db": -9.0,
+   "ganho_db": -13.03,
+   "pico_env30_dbfs": -27.59,
+   "pico_amostra_dbfs": -13.99
+  },
+  {
+   "t": 24.155,
+   "q": 580,
+   "arquivo": "2995_grampeador.mp3",
+   "nota": "carimbo SELO_14ABR",
+   "alvo_sobre_voz_db": -3.5,
+   "ganho_db": -4.11,
+   "pico_env30_dbfs": -22.09,
+   "pico_amostra_dbfs": -5.55
+  },
+  {
+   "t": 24.155,
+   "q": 580,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "papel do carimbo SELO_14ABR",
+   "alvo_sobre_voz_db": -8.0,
+   "ganho_db": -8.44,
+   "pico_env30_dbfs": -26.59,
+   "pico_amostra_dbfs": -9.07
+  },
+  {
+   "t": 24.155,
+   "q": 580,
+   "arquivo": "563_tambor_impacto.mp3",
+   "nota": "peso do carimbo SELO_14ABR",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": -20.43,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -20.51
+  },
+  {
+   "t": 25.5,
+   "q": 612,
+   "arquivo": "1061_relogio_tick.mp3",
+   "nota": "relógio RELOJ_2340",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": 6.65,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -8.84
+  },
+  {
+   "t": 25.5,
+   "q": 612,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "papel do relógio RELOJ_2340",
+   "alvo_sobre_voz_db": -15.5,
+   "ganho_db": -1.65,
+   "pico_env30_dbfs": -34.09,
+   "pico_amostra_dbfs": -17.47
+  },
+  {
+   "t": 25.512,
+   "q": 612,
+   "arquivo": "2995_grampeador.mp3",
+   "nota": "carimbo SELO_2340",
+   "alvo_sobre_voz_db": -3.5,
+   "ganho_db": -4.11,
+   "pico_env30_dbfs": -22.09,
+   "pico_amostra_dbfs": -5.55
+  },
+  {
+   "t": 25.512,
+   "q": 612,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "papel do carimbo SELO_2340",
+   "alvo_sobre_voz_db": -8.0,
+   "ganho_db": -8.44,
+   "pico_env30_dbfs": -26.59,
+   "pico_amostra_dbfs": -9.07
+  },
+  {
+   "t": 25.512,
+   "q": 612,
+   "arquivo": "563_tambor_impacto.mp3",
+   "nota": "peso do carimbo SELO_2340",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": -20.11,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -20.19
+  },
+  {
+   "t": 27.083,
+   "q": 650,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão ICE",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 27.083,
+   "q": 650,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador ICE",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -6.79,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.4
+  },
+  {
+   "t": 27.25,
+   "q": 654,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "tira TIRA_ICE",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -4.31,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -7.32
+  },
+  {
+   "t": 27.286,
+   "q": 655,
+   "arquivo": "2943_ramo_quebra.mp3",
+   "nota": "estalo do gelo (iceberg de papel)",
+   "alvo_sobre_voz_db": -7.5,
+   "ganho_db": -7.53,
+   "pico_env30_dbfs": -26.09,
+   "pico_amostra_dbfs": -8.82
+  },
+  {
+   "t": 27.286,
+   "q": 655,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_ICE:ICEBERG",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.1,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.09
+  },
+  {
+   "t": 27.306,
+   "q": 655,
+   "arquivo": "2945_galho_quebra.mp3",
+   "nota": "rachadura do gelo",
+   "alvo_sobre_voz_db": -9.0,
+   "ganho_db": -7.61,
+   "pico_env30_dbfs": -27.59,
+   "pico_amostra_dbfs": -9.25
+  },
+  {
+   "t": 27.929,
+   "q": 670,
+   "arquivo": "783_impacto_metal.mp3",
+   "nota": "impacto do iceberg no casco",
+   "alvo_sobre_voz_db": -7.0,
+   "ganho_db": -20.16,
+   "pico_env30_dbfs": -25.59,
+   "pico_amostra_dbfs": -21.31
+  },
+  {
+   "t": 27.929,
+   "q": 670,
+   "arquivo": "759_vidro_quebra.mp3",
+   "nota": "estalo seco do gelo",
+   "alvo_sobre_voz_db": -10.0,
+   "ganho_db": -24.33,
+   "pico_env30_dbfs": -28.59,
+   "pico_amostra_dbfs": -23.66
+  },
+  {
+   "t": 27.929,
+   "q": 670,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_ICE:CORTÓ",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.43
+  },
+  {
+   "t": 27.979,
+   "q": 671,
+   "arquivo": "498_heartbeat_impact.mp3",
+   "nota": "batida surda (o traço para)",
+   "alvo_sobre_voz_db": -9.5,
+   "ganho_db": -21.2,
+   "pico_env30_dbfs": -28.09,
+   "pico_amostra_dbfs": -21.93
+  },
+  {
+   "t": 28.229,
+   "q": 677,
+   "arquivo": "3076_casco_rangido.mp3",
+   "nota": "casco rastejando no gelo (pecio)",
+   "alvo_sobre_voz_db": -12.5,
+   "ganho_db": -22.09,
+   "pico_env30_dbfs": -31.09,
+   "pico_amostra_dbfs": -24.45
+  },
+  {
+   "t": 28.5,
+   "q": 684,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_ICE:RUTA",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.22,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.21
+  },
+  {
+   "t": 29.875,
+   "q": 717,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_HIELO:¿ERA",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 29.875,
+   "q": 717,
+   "arquivo": "1530_papel_desliza.mp3",
+   "nota": "tira TIRA_HIELO",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -10.08,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -10.75
+  },
+  {
+   "t": 29.917,
+   "q": 718,
+   "arquivo": "1489_aire_woosh.mp3",
+   "nota": "íris q714",
+   "alvo_sobre_voz_db": -9.0,
+   "ganho_db": -19.68,
+   "pico_env30_dbfs": -27.59,
+   "pico_amostra_dbfs": -21.22
+  },
+  {
+   "t": 30.083,
+   "q": 722,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão SMITH",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 30.083,
+   "q": 722,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador SMITH",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -7.07,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.11
+  },
+  {
+   "t": 30.143,
+   "q": 723,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_HIELO:SOLO",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.32,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.28
+  },
+  {
+   "t": 30.333,
+   "q": 728,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão DIARIO",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 30.333,
+   "q": 728,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador DIARIO",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -7.92,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.91
+  },
+  {
+   "t": 30.5,
+   "q": 732,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_HIELO:CULPA",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.09,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.07
+  },
+  {
+   "t": 31.071,
+   "q": 746,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_HIELO:HIELO?",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.43
+  },
+  {
+   "t": 32.583,
+   "q": 782,
+   "arquivo": "1492_cinematic_whoosh_fast.mp3",
+   "nota": "empurra q778",
+   "alvo_sobre_voz_db": -9.0,
+   "ganho_db": -13.03,
+   "pico_env30_dbfs": -27.59,
+   "pico_amostra_dbfs": -13.99
+  },
+  {
+   "t": 32.714,
+   "q": 785,
+   "arquivo": "1178_afundar_no_mar.mp3",
+   "nota": "o Titanic afunda no mar",
+   "alvo_sobre_voz_db": -5.0,
+   "ganho_db": -16.96,
+   "pico_env30_dbfs": -23.59,
+   "pico_amostra_dbfs": -17.73
+  },
+  {
+   "t": 32.917,
+   "q": 790,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "tira TIRA_HORAS",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -10.94,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -11.65
+  },
+  {
+   "t": 32.964,
+   "q": 791,
+   "arquivo": "783_impacto_metal.mp3",
+   "nota": "garganta do casco afundando",
+   "alvo_sobre_voz_db": -7.0,
+   "ganho_db": -20.74,
+   "pico_env30_dbfs": -25.59,
+   "pico_amostra_dbfs": -21.92
+  },
+  {
+   "t": 33.167,
+   "q": 796,
+   "arquivo": "1061_relogio_tick.mp3",
+   "nota": "relógio RELOJ_2340_0220",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": 6.78,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -8.65
+  },
+  {
+   "t": 33.167,
+   "q": 796,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "papel do relógio RELOJ_2340_0220",
+   "alvo_sobre_voz_db": -15.5,
+   "ganho_db": -1.65,
+   "pico_env30_dbfs": -34.09,
+   "pico_amostra_dbfs": -17.47
+  },
+  {
+   "t": 33.214,
+   "q": 797,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_HORAS:MENOS",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.22,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.22
+  },
+  {
+   "t": 33.287,
+   "q": 799,
+   "arquivo": "1069_sino_hora.mp3",
+   "nota": "sino do intervalo 23:40 → 02:20",
+   "alvo_sobre_voz_db": -14.5,
+   "ganho_db": -23.57,
+   "pico_env30_dbfs": -33.09,
+   "pico_amostra_dbfs": -23.76
+  },
+  {
+   "t": 33.714,
+   "q": 809,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_HORAS:TRES",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.43
+  },
+  {
+   "t": 33.814,
+   "q": 812,
+   "arquivo": "3076_casco_rangido.mp3",
+   "nota": "casco cedendo",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -22.22,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -24.58
+  },
+  {
+   "t": 34.071,
+   "q": 818,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_HORAS:HORAS",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.32,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.28
+  },
+  {
+   "t": 34.917,
+   "q": 838,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "régua de profundidade (papel)",
+   "alvo_sobre_voz_db": -11.5,
+   "ganho_db": -5.51,
+   "pico_env30_dbfs": -30.09,
+   "pico_amostra_dbfs": -8.46
+  },
+  {
+   "t": 34.94,
+   "q": 839,
+   "arquivo": "2995_grampeador.mp3",
+   "nota": "carimbo SELO_3800",
+   "alvo_sobre_voz_db": -3.5,
+   "ganho_db": -4.11,
+   "pico_env30_dbfs": -22.09,
+   "pico_amostra_dbfs": -5.55
+  },
+  {
+   "t": 34.94,
+   "q": 839,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "papel do carimbo SELO_3800",
+   "alvo_sobre_voz_db": -8.0,
+   "ganho_db": -8.44,
+   "pico_env30_dbfs": -26.59,
+   "pico_amostra_dbfs": -9.07
+  },
+  {
+   "t": 34.94,
+   "q": 839,
+   "arquivo": "563_tambor_impacto.mp3",
+   "nota": "peso do carimbo SELO_3800",
+   "alvo_sobre_voz_db": -11.0,
+   "ganho_db": -20.42,
+   "pico_env30_dbfs": -29.59,
+   "pico_amostra_dbfs": -20.52
+  },
+  {
+   "t": 34.977,
+   "q": 839,
+   "arquivo": "2604_deep_air_woosh.mp3",
+   "nota": "descida da régua até 3.800 m",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -21.64,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -21.94
+  },
+  {
+   "t": 35.167,
+   "q": 844,
+   "arquivo": "2996_papel_amassa_rapido.mp3",
+   "nota": "cartão PROA",
+   "alvo_sobre_voz_db": -8.5,
+   "ganho_db": -11.07,
+   "pico_env30_dbfs": -27.09,
+   "pico_amostra_dbfs": -11.37
+  },
+  {
+   "t": 35.167,
+   "q": 844,
+   "arquivo": "1133_camera_shutter.mp3",
+   "nota": "obturador PROA",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -6.79,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -13.4
+  },
+  {
+   "t": 38.583,
+   "q": 926,
+   "arquivo": "3108_cristal_chime.mp3",
+   "nota": "flash q922",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -13.91,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -17.53
+  },
+  {
+   "t": 38.75,
+   "q": 930,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "ficha KM",
+   "alvo_sobre_voz_db": -12.5,
+   "ganho_db": -6.39,
+   "pico_env30_dbfs": -31.09,
+   "pico_amostra_dbfs": -9.07
+  },
+  {
+   "t": 38.75,
+   "q": 930,
+   "arquivo": "1061_relogio_tick.mp3",
+   "nota": "tique da ficha KM",
+   "alvo_sobre_voz_db": -13.0,
+   "ganho_db": 2.86,
+   "pico_env30_dbfs": -31.59,
+   "pico_amostra_dbfs": -11.3
+  },
+  {
+   "t": 38.75,
+   "q": 930,
+   "arquivo": "2368_caneta_assina.mp3",
+   "nota": "rota que faltava acesa (pecio → Nova York)",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -13.19,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -20.19
+  },
+  {
+   "t": 38.786,
+   "q": 931,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador CHIP_KM:KM HASTA NUEVA YORK",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.09,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.06
+  },
+  {
+   "t": 42.0,
+   "q": 1008,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "tira TIRA_CUANTO",
+   "alvo_sobre_voz_db": -10.5,
+   "ganho_db": -4.57,
+   "pico_env30_dbfs": -29.09,
+   "pico_amostra_dbfs": -7.68
+  },
+  {
+   "t": 42.0,
+   "q": 1008,
+   "arquivo": "1069_sino_hora.mp3",
+   "nota": "sino da pergunta final",
+   "alvo_sobre_voz_db": -16.0,
+   "ganho_db": -24.97,
+   "pico_env30_dbfs": -34.59,
+   "pico_amostra_dbfs": -25.17
+  },
+  {
+   "t": 42.071,
+   "q": 1010,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_CUANTO:¿CUÁNTO",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.43
+  },
+  {
+   "t": 42.429,
+   "q": 1018,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_CUANTO:FALTABA",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.22,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.22
+  },
+  {
+   "t": 43.0,
+   "q": 1032,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_CUANTO:PARA",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.41,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.42
+  },
+  {
+   "t": 43.214,
+   "q": 1037,
+   "arquivo": "2369_marcador_risca.mp3",
+   "nota": "marcador TIRA_CUANTO:LLEGAR?",
+   "alvo_sobre_voz_db": -12.0,
+   "ganho_db": -11.32,
+   "pico_env30_dbfs": -30.59,
+   "pico_amostra_dbfs": -18.28
+  },
+  {
+   "t": 44.583,
+   "q": 1070,
+   "arquivo": "1492_cinematic_whoosh_fast.mp3",
+   "nota": "recua q1066",
+   "alvo_sobre_voz_db": -9.5,
+   "ganho_db": -13.29,
+   "pico_env30_dbfs": -28.09,
+   "pico_amostra_dbfs": -14.29
+  },
+  {
+   "t": 44.703,
+   "q": 1073,
+   "arquivo": "167_sweep_largo_aire.mp3",
+   "nota": "ar do plano aberto",
+   "alvo_sobre_voz_db": -12.5,
+   "ganho_db": -17.3,
+   "pico_env30_dbfs": -31.09,
+   "pico_amostra_dbfs": -17.41
+  },
+  {
+   "t": 44.833,
+   "q": 1076,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "título final da série",
+   "alvo_sobre_voz_db": -9.0,
+   "ganho_db": -9.78,
+   "pico_env30_dbfs": -27.59,
+   "pico_amostra_dbfs": -10.38
+  },
+  {
+   "t": 44.883,
+   "q": 1077,
+   "arquivo": "2380_papel_movimiento.mp3",
+   "nota": "papel do título final",
+   "alvo_sobre_voz_db": -13.5,
+   "ganho_db": -8.14,
+   "pico_env30_dbfs": -32.09,
+   "pico_amostra_dbfs": -9.62
+  },
+  {
+   "t": 45.25,
+   "q": 1086,
+   "arquivo": "386_jornal_cai.mp3",
+   "nota": "botão SÍGUEME (papel)",
+   "alvo_sobre_voz_db": -5.5,
+   "ganho_db": -6.29,
+   "pico_env30_dbfs": -24.09,
+   "pico_amostra_dbfs": -6.82
+  },
+  {
+   "t": 45.25,
+   "q": 1086,
+   "arquivo": "563_tambor_impacto.mp3",
+   "nota": "botão SÍGUEME (impacto)",
+   "alvo_sobre_voz_db": -5.5,
+   "ganho_db": -14.67,
+   "pico_env30_dbfs": -24.09,
+   "pico_amostra_dbfs": -14.76
+  },
+  {
+   "t": 45.25,
+   "q": 1086,
+   "arquivo": "3108_cristal_chime.mp3",
+   "nota": "botão SÍGUEME (brilho)",
+   "alvo_sobre_voz_db": -10.0,
+   "ganho_db": -13.32,
+   "pico_env30_dbfs": -28.59,
+   "pico_amostra_dbfs": -16.27
+  },
+  {
+   "t": 45.25,
+   "q": 1086,
+   "arquivo": "1069_sino_hora.mp3",
+   "nota": "sino do botão SÍGUEME",
+   "alvo_sobre_voz_db": -15.5,
+   "ganho_db": -24.47,
+   "pico_env30_dbfs": -34.09,
+   "pico_amostra_dbfs": -24.67
+  }
+ ],
+ "contagem": 144,
+ "por_arquivo": {
+  "1061_relogio_tick.mp3": 6,
+  "1069_sino_hora.mp3": 3,
+  "1133_camera_shutter.mp3": 12,
+  "1178_afundar_no_mar.mp3": 1,
+  "1489_aire_woosh.mp3": 1,
+  "1492_cinematic_whoosh_fast.mp3": 3,
+  "1530_papel_desliza.mp3": 3,
+  "1654_buzina_distante.mp3": 3,
+  "167_sweep_largo_aire.mp3": 1,
+  "2350_sparkle_whoosh.mp3": 1,
+  "2368_caneta_assina.mp3": 3,
+  "2369_marcador_risca.mp3": 38,
+  "2378_tesoura_corta.mp3": 1,
+  "2380_papel_movimiento.mp3": 12,
+  "2385_papel_arruga.mp3": 1,
+  "2604_deep_air_woosh.mp3": 1,
+  "2632_whoosh_vento.mp3": 1,
+  "2943_ramo_quebra.mp3": 1,
+  "2945_galho_quebra.mp3": 2,
+  "2995_grampeador.mp3": 5,
+  "2996_papel_amassa_rapido.mp3": 13,
+  "3062_magic_sparkle.mp3": 1,
+  "3076_casco_rangido.mp3": 5,
+  "3108_cristal_chime.mp3": 3,
+  "386_jornal_cai.mp3": 12,
+  "498_heartbeat_impact.mp3": 2,
+  "563_tambor_impacto.mp3": 6,
+  "759_vidro_quebra.mp3": 1,
+  "783_impacto_metal.mp3": 2
+ },
+ "fontes": {
+  "trilha": "Mixkit 614_silent_descent.mp3 (Eugenio Mininni)",
+  "efeitos": "Mixkit SFX (fuentes_mixkit/)",
+  "camas": [
+   "1191_mar_distante_hum.mp3",
+   "1194_mar_grosso_loop.mp3",
+   "1172_vento_frio.mp3",
+   "1046_relogio_campainha.mp3",
+   "1045_relogio_tic_tac.mp3",
+   "1196_mar_ondas_loop.mp3"
+  ]
+ }
+}

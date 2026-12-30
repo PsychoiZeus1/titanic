@@ -1,0 +1,649 @@
+{
+ "fim": 1152,
+ "duracao_s": 48.0,
+ "camadas": 100,
+ "mundo": 9,
+ "tela": 91,
+ "transicoes": [
+  [
+   88,
+   94,
+   "flash"
+  ],
+  [
+   170,
+   176,
+   "rasgo"
+  ],
+  [
+   344,
+   350,
+   "flash"
+  ],
+  [
+   406,
+   412,
+   "flash"
+  ],
+  [
+   570,
+   578,
+   "empurra"
+  ],
+  [
+   714,
+   722,
+   "iris"
+  ],
+  [
+   778,
+   786,
+   "empurra"
+  ],
+  [
+   922,
+   930,
+   "flash"
+  ],
+  [
+   1066,
+   1074,
+   "recua"
+  ]
+ ],
+ "ajustes_texto": [],
+ "viagem": {
+  "saida_q": 423.4285714285714,
+  "cherburgo_q": 469.71428571428567,
+  "cherburgo_saida_q": 479.0,
+  "queenstown_q": 486.85714285714283,
+  "queenstown_saida_q": 504.0,
+  "pecio_q": 670.2857142857142,
+  "hundio_q": 785.1428571428571,
+  "s_pecio": 1914.0,
+  "s_total": 2768.95
+ },
+ "eventos": [
+  {
+   "q": 2.0,
+   "t": 0.083,
+   "cls": "pouso",
+   "nome": "TITULO_1"
+  },
+  {
+   "q": 3.429,
+   "t": 0.143,
+   "cls": "marcador",
+   "nome": "TITULO_1:VIAJES",
+   "q1": 15.428571428571427
+  },
+  {
+   "q": 4.0,
+   "t": 0.167,
+   "cls": "traco",
+   "nome": "TRAZO_S1",
+   "q1": 78
+  },
+  {
+   "q": 20.571,
+   "t": 0.857,
+   "cls": "marcador",
+   "nome": "TITULO_1:RELOJ",
+   "q1": 30.857142857142854
+  },
+  {
+   "q": 40.0,
+   "t": 1.667,
+   "cls": "pouso",
+   "nome": "TITULO_2"
+  },
+  {
+   "q": 42.857,
+   "t": 1.786,
+   "cls": "marcador",
+   "nome": "TITULO_2:TIEMPO",
+   "q1": 53.14285714285714
+  },
+  {
+   "q": 60.0,
+   "t": 2.5,
+   "cls": "marcador",
+   "nome": "TITULO_2:TENSIÓN",
+   "q1": 73.71428571428571
+  },
+  {
+   "q": 78.0,
+   "t": 3.25,
+   "cls": "corte",
+   "nome": "TRAZO_S1"
+  },
+  {
+   "q": 80.0,
+   "t": 3.333,
+   "cls": "traco",
+   "nome": "ROTA_FANTASMA",
+   "q1": 104
+  },
+  {
+   "q": 92.0,
+   "t": 3.833,
+   "cls": "pouso",
+   "nome": "TITANIC"
+  },
+  {
+   "q": 97.714,
+   "t": 4.071,
+   "cls": "marcador",
+   "nome": "TITANIC:TITANIC",
+   "q1": 113.14285714285714
+  },
+  {
+   "q": 104.0,
+   "t": 4.333,
+   "cls": "pouso",
+   "nome": "SUBTITULO"
+  },
+  {
+   "q": 125.143,
+   "t": 5.214,
+   "cls": "marcador",
+   "nome": "SUBTITULO:RUTA",
+   "q1": 132.0
+  },
+  {
+   "q": 140.571,
+   "t": 5.857,
+   "cls": "marcador",
+   "nome": "SUBTITULO:CORTA",
+   "q1": 152.57142857142856
+  },
+  {
+   "q": 178.0,
+   "t": 7.417,
+   "cls": "pouso",
+   "nome": "TIRA_BARCO"
+  },
+  {
+   "q": 180.0,
+   "t": 7.5,
+   "cls": "marcador",
+   "nome": "TIRA_BARCO:BARCO",
+   "q1": 188.57142857142856
+  },
+  {
+   "q": 186.0,
+   "t": 7.75,
+   "cls": "pouso",
+   "nome": "CARTA_REBOQUE"
+  },
+  {
+   "q": 188.571,
+   "t": 7.857,
+   "cls": "marcador",
+   "nome": "TIRA_BARCO:MÁS",
+   "q1": 195.42857142857142
+  },
+  {
+   "q": 192.0,
+   "t": 8.0,
+   "cls": "pouso",
+   "nome": "CARTA_BOTES"
+  },
+  {
+   "q": 195.429,
+   "t": 8.143,
+   "cls": "marcador",
+   "nome": "TIRA_BARCO:GRANDE",
+   "q1": 204.0
+  },
+  {
+   "q": 209.143,
+   "t": 8.714,
+   "cls": "marcador",
+   "nome": "TIRA_BARCO:MUNDO",
+   "q1": 217.7142857142857
+  },
+  {
+   "q": 224.0,
+   "t": 9.333,
+   "cls": "marcador",
+   "nome": "TIRA_BOTES:LLEVABA",
+   "q1": 228.0
+  },
+  {
+   "q": 224.0,
+   "t": 9.333,
+   "cls": "pouso",
+   "nome": "TIRA_BOTES"
+  },
+  {
+   "q": 228.0,
+   "t": 9.5,
+   "cls": "marcador",
+   "nome": "TIRA_BOTES:BOTES",
+   "q1": 240.0
+  },
+  {
+   "q": 228.0,
+   "t": 9.5,
+   "cls": "pouso",
+   "nome": "CHIP_BOTES"
+  },
+  {
+   "q": 248.571,
+   "t": 10.357,
+   "cls": "marcador",
+   "nome": "TIRA_BOTES:MITAD",
+   "q1": 257.1428571428571
+  },
+  {
+   "q": 248.571,
+   "t": 10.357,
+   "cls": "marcador",
+   "nome": "CHIP_BOTES:PLAZAS EN BOTES",
+   "q1": 257.1428571428571
+  },
+  {
+   "q": 266.0,
+   "t": 11.083,
+   "cls": "marcador",
+   "nome": "TIRA_2200:2.200",
+   "q1": 320.57142857142856
+  },
+  {
+   "q": 266.0,
+   "t": 11.083,
+   "cls": "marcador",
+   "nome": "TIRA_2200:PERSONAS",
+   "q1": 320.57142857142856
+  },
+  {
+   "q": 266.0,
+   "t": 11.083,
+   "cls": "pouso",
+   "nome": "TIRA_2200"
+  },
+  {
+   "q": 272.0,
+   "t": 11.333,
+   "cls": "carimbo",
+   "nome": "SELO_2200"
+  },
+  {
+   "q": 351.0,
+   "t": 14.625,
+   "cls": "marcador",
+   "nome": "TIRA_FECHA:10 DE ABRIL",
+   "q1": 365.1428571428571
+  },
+  {
+   "q": 351.0,
+   "t": 14.625,
+   "cls": "pouso",
+   "nome": "TIRA_FECHA"
+  },
+  {
+   "q": 351.714,
+   "t": 14.655,
+   "cls": "carimbo",
+   "nome": "SELO_10ABR"
+  },
+  {
+   "q": 358.0,
+   "t": 14.917,
+   "cls": "pouso",
+   "nome": "CARTA_DOCA"
+  },
+  {
+   "q": 368.571,
+   "t": 15.357,
+   "cls": "marcador",
+   "nome": "TIRA_FECHA:1912",
+   "q1": 397.71428571428567
+  },
+  {
+   "q": 408.0,
+   "t": 17.0,
+   "cls": "partida",
+   "nome": "BARCO_INICIO"
+  },
+  {
+   "q": 416.0,
+   "t": 17.333,
+   "cls": "pouso",
+   "nome": "CARTA_PERFIL"
+  },
+  {
+   "q": 420.0,
+   "t": 17.5,
+   "cls": "pouso",
+   "nome": "CARTA_SAINDO"
+  },
+  {
+   "q": 423.429,
+   "t": 17.643,
+   "cls": "partida",
+   "nome": "BARCO"
+  },
+  {
+   "q": 423.429,
+   "t": 17.643,
+   "cls": "traco",
+   "nome": "TRAZO_ROTA",
+   "q1": 670.2857142857142,
+   "pausas": [
+    469.71428571428567,
+    486.85714285714283,
+    479.0,
+    504.0
+   ]
+  },
+  {
+   "q": 462.0,
+   "t": 19.25,
+   "cls": "pouso",
+   "nome": "CARTA_CHERB"
+  },
+  {
+   "q": 469.714,
+   "t": 19.571,
+   "cls": "escala",
+   "nome": "CHERBURGO"
+  },
+  {
+   "q": 479.0,
+   "t": 19.958,
+   "cls": "partida",
+   "nome": "BARCO_CHERBURGO"
+  },
+  {
+   "q": 486.857,
+   "t": 20.286,
+   "cls": "escala",
+   "nome": "QUEENSTOWN"
+  },
+  {
+   "q": 494.0,
+   "t": 20.583,
+   "cls": "pouso",
+   "nome": "CARTA_QUEEN"
+  },
+  {
+   "q": 498.0,
+   "t": 20.75,
+   "cls": "pouso",
+   "nome": "CARTA_QPART"
+  },
+  {
+   "q": 504.0,
+   "t": 21.0,
+   "cls": "partida",
+   "nome": "BARCO_QUEENSTOWN"
+  },
+  {
+   "q": 518.0,
+   "t": 21.583,
+   "cls": "pouso",
+   "nome": "TIRA_RUMBO"
+  },
+  {
+   "q": 522.857,
+   "t": 21.786,
+   "cls": "marcador",
+   "nome": "TIRA_RUMBO:RUMBO",
+   "q1": 529.7142857142857
+  },
+  {
+   "q": 531.429,
+   "t": 22.143,
+   "cls": "marcador",
+   "nome": "TIRA_RUMBO:NUEVA",
+   "q1": 538.2857142857142
+  },
+  {
+   "q": 538.286,
+   "t": 22.429,
+   "cls": "marcador",
+   "nome": "TIRA_RUMBO:YORK",
+   "q1": 548.5714285714286
+  },
+  {
+   "q": 579.714,
+   "t": 24.155,
+   "cls": "carimbo",
+   "nome": "SELO_14ABR"
+  },
+  {
+   "q": 612.0,
+   "t": 25.5,
+   "cls": "pouso",
+   "nome": "RELOJ_2340"
+  },
+  {
+   "q": 612.286,
+   "t": 25.512,
+   "cls": "carimbo",
+   "nome": "SELO_2340"
+  },
+  {
+   "q": 650.0,
+   "t": 27.083,
+   "cls": "pouso",
+   "nome": "CARTA_ICE"
+  },
+  {
+   "q": 654.0,
+   "t": 27.25,
+   "cls": "pouso",
+   "nome": "TIRA_ICE"
+  },
+  {
+   "q": 654.857,
+   "t": 27.286,
+   "cls": "iceberg",
+   "nome": "ICEBERG_PAPEL"
+  },
+  {
+   "q": 654.857,
+   "t": 27.286,
+   "cls": "marcador",
+   "nome": "TIRA_ICE:ICEBERG",
+   "q1": 666.8571428571428
+  },
+  {
+   "q": 670.286,
+   "t": 27.929,
+   "cls": "chegada",
+   "nome": "BARCO_PECIO"
+  },
+  {
+   "q": 670.286,
+   "t": 27.929,
+   "cls": "corte",
+   "nome": "TRAZO_ROTA"
+  },
+  {
+   "q": 670.286,
+   "t": 27.929,
+   "cls": "marcador",
+   "nome": "TIRA_ICE:CORTÓ",
+   "q1": 678.8571428571428
+  },
+  {
+   "q": 684.0,
+   "t": 28.5,
+   "cls": "marcador",
+   "nome": "TIRA_ICE:RUTA",
+   "q1": 694.2857142857142
+  },
+  {
+   "q": 717.0,
+   "t": 29.875,
+   "cls": "marcador",
+   "nome": "TIRA_HIELO:¿ERA",
+   "q1": 723.4285714285714
+  },
+  {
+   "q": 717.0,
+   "t": 29.875,
+   "cls": "pouso",
+   "nome": "TIRA_HIELO"
+  },
+  {
+   "q": 722.0,
+   "t": 30.083,
+   "cls": "pouso",
+   "nome": "CARTA_SMITH"
+  },
+  {
+   "q": 723.429,
+   "t": 30.143,
+   "cls": "marcador",
+   "nome": "TIRA_HIELO:SOLO",
+   "q1": 732.0
+  },
+  {
+   "q": 728.0,
+   "t": 30.333,
+   "cls": "pouso",
+   "nome": "CARTA_DIARIO"
+  },
+  {
+   "q": 732.0,
+   "t": 30.5,
+   "cls": "marcador",
+   "nome": "TIRA_HIELO:CULPA",
+   "q1": 740.5714285714286
+  },
+  {
+   "q": 745.714,
+   "t": 31.071,
+   "cls": "marcador",
+   "nome": "TIRA_HIELO:HIELO?",
+   "q1": 756.0
+  },
+  {
+   "q": 785.143,
+   "t": 32.714,
+   "cls": "afundar",
+   "nome": "BARCO"
+  },
+  {
+   "q": 790.0,
+   "t": 32.917,
+   "cls": "pouso",
+   "nome": "TIRA_HORAS"
+  },
+  {
+   "q": 796.0,
+   "t": 33.167,
+   "cls": "pouso",
+   "nome": "RELOJ_2340_0220"
+  },
+  {
+   "q": 797.143,
+   "t": 33.214,
+   "cls": "marcador",
+   "nome": "TIRA_HORAS:MENOS",
+   "q1": 805.7142857142857
+  },
+  {
+   "q": 809.143,
+   "t": 33.714,
+   "cls": "marcador",
+   "nome": "TIRA_HORAS:TRES",
+   "q1": 817.7142857142857
+  },
+  {
+   "q": 817.714,
+   "t": 34.071,
+   "cls": "marcador",
+   "nome": "TIRA_HORAS:HORAS",
+   "q1": 828.0
+  },
+  {
+   "q": 838.0,
+   "t": 34.917,
+   "cls": "pouso",
+   "nome": "CINTA"
+  },
+  {
+   "q": 838.571,
+   "t": 34.94,
+   "cls": "carimbo",
+   "nome": "SELO_3800"
+  },
+  {
+   "q": 844.0,
+   "t": 35.167,
+   "cls": "pouso",
+   "nome": "CARTA_PROA"
+  },
+  {
+   "q": 930.0,
+   "t": 38.75,
+   "cls": "pouso",
+   "nome": "CHIP_KM"
+  },
+  {
+   "q": 930.0,
+   "t": 38.75,
+   "cls": "traco",
+   "nome": "ROTA_RECALQUE",
+   "q1": 1004
+  },
+  {
+   "q": 930.857,
+   "t": 38.786,
+   "cls": "marcador",
+   "nome": "CHIP_KM:KM HASTA NUEVA YORK",
+   "q1": 985.7142857142857
+  },
+  {
+   "q": 1008.0,
+   "t": 42.0,
+   "cls": "pouso",
+   "nome": "TIRA_CUANTO"
+  },
+  {
+   "q": 1009.714,
+   "t": 42.071,
+   "cls": "marcador",
+   "nome": "TIRA_CUANTO:¿CUÁNTO",
+   "q1": 1018.2857142857142
+  },
+  {
+   "q": 1018.286,
+   "t": 42.429,
+   "cls": "marcador",
+   "nome": "TIRA_CUANTO:FALTABA",
+   "q1": 1032.0
+  },
+  {
+   "q": 1032.0,
+   "t": 43.0,
+   "cls": "marcador",
+   "nome": "TIRA_CUANTO:PARA",
+   "q1": 1037.142857142857
+  },
+  {
+   "q": 1037.143,
+   "t": 43.214,
+   "cls": "marcador",
+   "nome": "TIRA_CUANTO:LLEGAR?",
+   "q1": 1049.142857142857
+  },
+  {
+   "q": 1076.0,
+   "t": 44.833,
+   "cls": "pouso",
+   "nome": "TITULO_FINAL"
+  },
+  {
+   "q": 1086.0,
+   "t": 45.25,
+   "cls": "pouso",
+   "nome": "BOTON"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# cuadros e intermedios que se regeneran con cena_titanic.py
+previa/quadros*/
+previa/sem_som.mp4
+previa/_tit_*.png
+previa/_crop_*.png
+previa/_dbg_*
+previa/_ver_*
+
+# fuentes Mixkit: no se redistribuyen (ver README/CREDITOS)
+som/fuentes_mixkit/
+som/_*.wav
+som/narracao_nivel.wav
+som/trilha_bruta_nivel.wav
+som/trilha_no_nivel.wav
+som/camas_so.wav
+som/efeitos_so.wav
+som/_mixkit_*.html
